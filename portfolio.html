@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio – My Work</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0d0d0d;
+            color: #e6e6e6;
+            scroll-behavior: smooth;
+        }
+        header {
+            padding: 20px 40px;
+            background: #141414;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            border-bottom: 1px solid #333;
+        }
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #ccc;
+            transition: all 0.3s;
+            font-size: 16px;
+        }
+        nav a.active {
+            color: #fff;
+            font-size: 18px;
+        }
+        .section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .section h2 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        .project-card {
+            background: #1a1a1a;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+            transition: 0.3s;
+        }
+        .project-card:hover {
+            transform: translateY(-6px);
+        }
+        .project-image {
+            width: 100%;
+            height: 180px;
+            background: #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: #777;
+        }
+        .project-content {
+            padding: 15px;
+        }
+        .project-title {
+            font-size: 20px;
+            margin-bottom: 6px;
+        }
+        .project-desc {
+            font-size: 14px;
+            color: #b3b3b3;
+        }
+        .about-box, .contact-box {
+            background: #1a1a1a;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+            margin: auto;
+        }
+        .about-box {
+            max-width: 800px;
+            line-height: 1.7;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .about-box img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 3px solid #fff;
+        }
+        .contact-box {
+            max-width: 600px;
+        }
+        .contact-item {
+            margin-bottom: 12px;
+        }
+        footer {
+            margin-top: 60px;
+            text-align: center;
+            padding: 20px;
+            background: #141414;
+            color: #999;
+            border-top: 1px solid #333;
+        }
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            nav a {
+                margin-left: 0;
+                margin-right: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Your Name</div>
+    <nav>
+        <a href="#work" id="link-work">My Work</a>
+        <a href="#about" id="link-about">About Me</a>
+        <a href="#contact" id="link-contact">Contact</a>
+    </nav>
+</header>
+
+<section class="section" id="work">
+    <h2>My Work</h2>
+    <div class="grid">
+        <div class="project-card">
+            <div class="project-image">Image 1</div>
+            <div class="project-content">
+                <div class="project-title">Project Alpha</div>
+                <div class="project-desc">A modern branding concept focusing on minimal design.</div>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-image">Image 2</div>
+            <div class="project-content">
+                <div class="project-title">Project Nova</div>
+                <div class="project-desc">Creative poster artwork blending gradients and shapes.</div>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-image">Image 3</div>
+            <div class="project-content">
+                <div class="project-title">Project Zenith</div>
+                <div class="project-desc">Minimal logo design created for a lifestyle brand.</div>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-image">Image 4</div>
+            <div class="project-content">
+                <div class="project-title">Project Orion</div>
+                <div class="project-desc">Experimental typography artwork using geometric forms.</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="about">
+    <h2>About Me</h2>
+    <div class="about-box">
+        <img src="your-photo.jpg" alt="Your Name">
+        <p><strong>Your Name</strong> is a graphic designer who specializes in clean, minimal, and modern visuals. Skilled in branding, logo design, poster design, and digital art.</p>
+        <p>With a passion for simplicity and strong visual storytelling, every project is crafted with detail and style.</p>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact</h2>
+    <div class="contact-box">
+        <div class="contact-item"><strong>Email:</strong> your@email.com</div>
+        <div class="contact-item"><strong>Phone:</strong> +975-00000000</div>
+        <div class="contact-item"><strong>Location:</strong> Bhutan</div>
+    </div>
+</section>
+
+<footer>
+    © 2025 Your Name — All Rights Reserved
+</footer>
+
+<script>
+// Scroll animation and active menu highlight
+const sections = document.querySelectorAll('.section');
+const navLinks = {
+    'work': document.getElementById('link-work'),
+    'about': document.getElementById('link-about'),
+    'contact': document.getElementById('link-contact')
+};
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add('visible');
+            for(const key in navLinks){
+                if(entry.target.id === key){
+                    navLinks[key].classList.add('active');
+                } else {
+                    navLinks[key].classList.remove('active');
+                }
+            }
+        }
+    });
+}, { threshold: 0.4 });
+sections.forEach(section => observer.observe(section));
+</script>
+
+</body>
+</html>
